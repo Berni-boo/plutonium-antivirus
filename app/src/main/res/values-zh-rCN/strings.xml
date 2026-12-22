@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_version">版本：%s</string>
+    <string name="lblOnionRoutingEnabledHint">正在通过 Tor 下载，这可能需要一段时间…</string>
+    <string name="lblOnionRoutingNotInstalled">Orbot 未安装！</string>
+    <string name="lblFullCredits">致谢</string>
+    <string name="lblNotificationMalwareDetectionTitle">恶意程序检测</string>
+    <string name="lblNotificationMalwareDetectionDescription">用于在检测到恶意程序时发出警报</string>
+    <string name="lblNotificationRealtimeTitle">实时扫描</string>
+    <string name="lblNotificationRealtimeDescription">用于显示已扫描文件数量和维护后台服务</string>
+    <string name="lblNotificationRealtimeText">实时检测已知恶意程序</string>
+    <string name="lblNotificationRealtimeStopped">Hypatia：实时扫描已停止</string>
+    <string name="lblNotificationRealtimeDetection">检测到恶意程序：</string>
+    <string name="main_no_database_available">无可用数据库，不执行扫描…</string>
+    <string name="main_starting_scan">开始扫描…</string>
+    <string name="main_cancelling_scan">正在取消扫描…</string>
+    <string name="main_files_pending_scan">%s 个文件等待扫描</string>
+    <string name="main_database_loading">正在加载数据库…</string>
+    <string name="main_database_loaded">已加载带有 %s 个特征码的数据库</string>
+    <string name="main_files_scanned_count">已扫描 %s 个文件</string>
+    <string name="self_test_result_success">自检成功.</string>
+    <string name="ignoreDetection">忽略</string>
+    <string name="confirm_delete_title">确定删除</string>
+    <string name="confirm_update_summary">您似乎正在使用按流量计费的网络连接。您确定要更新数据库吗？
+\n这可能下载最多 %s MB 的数据，并可能产生额外费用。</string>
+    <string name="confirm_lookup_summary">确定在浏览器中打开VirusTotal.com并提交以下哈希值吗？</string>
+    <string name="lblNoNetwork">没有网络连接！</string>
+    <string name="self_test_result_failure">自检失败！</string>
+    <string name="uninstallApp">卸载</string>
+    <string name="deleteFile">删除</string>
+    <string name="deleted">已删除！</string>
+    <string name="detections_none">未找到匹配项 :)</string>
+    <string name="ignored">已忽略！</string>
+    <string name="confirm_delete_summary">您确定要删除以下文件吗？</string>
+    <string name="delete_failed">删除失败！</string>
+    <string name="confirm_update_title">确定下载</string>
+    <string name="lblNotificationLinkDetection">检测到恶意链接：</string>
+    <string name="lblWroteTestFiles">自检文件已编写！</string>
+    <string name="lblLinkScannerToggle">链接扫描器</string>
+    <string name="confirm_link_scanner_title">启用链接扫描器？</string>
+    <string name="accessibility_service_label">Hypatia链接扫描器</string>
+    <string name="confirm_link_scanner_summary">[实验性功能]
+\n此功能将下载一个额外的域名数据库。
+\n在屏幕内容中找到的任何域名都将与该数据库进行比对。
+\n这需要手动授予辅助功能服务权限。
+\n这可能会对包含大量文本的屏幕产生显著的性能影响。</string>
+    <string name="accessibility_service_description">从所有屏幕文本内容中提取域名，并比对屏蔽列表进行检查</string>
+    <string name="confirm_lookup_title">确定查询</string>
+    <string name="lookupVT">查询</string>
+</resources>

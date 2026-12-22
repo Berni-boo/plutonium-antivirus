@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_version">Версия: %s</string>
+    <string name="lblOnionRoutingEnabledHint">Загрузка через Tor может занять некоторое время…</string>
+    <string name="lblOnionRoutingNotInstalled">Orbot не установлен!</string>
+    <string name="lblFullCredits">Благодарность</string>
+    <string name="lblNotificationMalwareDetectionTitle">Обнаружение вредоносного ПО</string>
+    <string name="lblNotificationMalwareDetectionDescription">Используется для оповещения при обнаружении вредоносного ПО</string>
+    <string name="lblNotificationRealtimeTitle">Сканер в реальном времени</string>
+    <string name="lblNotificationRealtimeDescription">Используется для отображения счетчика просканированных файлов и поддержки фоновой службы</string>
+    <string name="lblNotificationRealtimeText">Вредоносное ПО обнаруживается в реальном времени</string>
+    <string name="lblNotificationRealtimeStopped">Hypatia: сканирование в реальном времени остановлено</string>
+    <string name="lblNotificationRealtimeDetection">Обнаружено вредоносное ПО:</string>
+    <string name="main_no_database_available">База данных недоступна, сканирование не выполняется…</string>
+    <string name="main_starting_scan">Запуск сканирования…</string>
+    <string name="main_cancelling_scan">Отмена сканирования…</string>
+    <string name="main_files_pending_scan">%s файла(-ов) ожидают сканирования</string>
+    <string name="main_database_loading">Загрузка базы данных…</string>
+    <string name="main_database_loaded">Загружена база данных с %s сигнатурами</string>
+    <string name="main_files_scanned_count">Просканировано %s файлов</string>
+    <string name="lblNoNetwork">Нет подключения к сети!</string>
+    <string name="self_test_result_success">Самотестирование прошло успешно.</string>
+    <string name="self_test_result_failure">Самотестирование завершено неудачно!</string>
+    <string name="lookupVT">Поиск</string>
+    <string name="deleteFile">Удалить</string>
+    <string name="deleted">Удалено!</string>
+    <string name="ignoreDetection">Игнорировать</string>
+    <string name="detections_none">Совпадений не найдено :)</string>
+    <string name="confirm_lookup_title">Подтвердить поиск</string>
+    <string name="confirm_lookup_summary">Вы уверены, что хотите открыть сайт VirusTotal.com в браузере со следующим хэшем?</string>
+    <string name="confirm_delete_title">Подтвердить удаление</string>
+    <string name="confirm_delete_summary">Вы действительно хотите удалить следующий файл?</string>
+    <string name="delete_failed">Удалить не удалось!</string>
+    <string name="ignored">Проигнорирован!</string>
+    <string name="uninstallApp">Удалить</string>
+    <string name="confirm_update_title">Подтвердить загрузку</string>
+    <string name="confirm_update_summary">Похоже, вы используете тарифицируемое подключение. Вы уверены, что хотите обновить базы данных?\nОбъем загружаемых данных может достигать %s мегабайт.</string>
+    <string name="lblWroteTestFiles">Записаны тестовые файлы!</string>
+    <string name="lblNotificationLinkDetection">Обнаружена вредоносная ссылка:</string>
+    <string name="accessibility_service_description">Извлекает домены из всего текстового содержимого экрана и проверяет их на соответствие списку блокировок</string>
+    <string name="lblLinkScannerToggle">Сканер ссылок</string>
+    <string name="confirm_link_scanner_title">Включить сканер ссылок?</string>
+    <string name="confirm_link_scanner_summary">[ЭКСПЕРИМЕНТАЛЬНО]
+\nЭто позволит загрузить дополнительную базу данных доменов.
+\nВсе домены, найденные в содержимом экрана, будут проверены по этой базе.
+\nДля этого необходимо вручную предоставить разрешение службе доступности.
+\nЭто может существенно повлиять на производительность экранов с большим количеством текста.</string>
+    <string name="accessibility_service_label">Сканер Hypatia Link</string>
+    <string name="app_disclaimer">Это всего лишь вредоносный сканер, сравнивающий файлы с известными хэш-суммами из баз данных вредоносных программ, а не чудодейстенное средство, обеспечивающее Вашей системе свехзащищённость. Вам следует быть осторожным и обращать внимание на то, что скачиваете/куда клацаете!</string>
+</resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Erzeugt von graphics/icon/build_icon.py -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="1.0"
+        android:scaleY="1.0"
+        android:translateX="0"
+        android:translateY="0">
+        <path
+            android:pathData="M34,37.5L54,30L74,37.5V53C74,66 66,74.5 54,79C42,74.5 34,66 34,53Z"
+            android:strokeWidth="4"
+            android:strokeColor="#FFFFFF"
+            android:strokeLineJoin="round" />
+        <group
+            android:pivotX="54"
+            android:pivotY="54"
+            android:scaleX="0.68"
+            android:scaleY="0.68"
+            android:translateY="-1.5">
+            <path
+                android:pathData="M35,70V39H43.5A8.5,8.5 0,0 1,43.5 56H35M61,50V62.5A6.25,6.25 0,0 0,73.5 62.5V50M73.5,61V69.5"
+                android:strokeWidth="6.5"
+                android:strokeColor="#FFFFFF"
+                android:strokeLineCap="round"
+                android:strokeLineJoin="round" />
+        </group>
+    </group>
+</vector>

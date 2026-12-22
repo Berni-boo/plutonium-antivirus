@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_version">Verzija: %s</string>
+    <string name="lblOnionRoutingEnabledHint">Preuzimanje preko Tor-a, ovo može potrajati…</string>
+    <string name="lblOnionRoutingNotInstalled">Orbot nije instaliran!</string>
+    <string name="lblNotificationMalwareDetectionTitle">Otkrivanje zlonamjernog softvera</string>
+    <string name="lblNotificationRealtimeTitle">Skener u stvarnom vremenu</string>
+    <string name="lblNotificationRealtimeDetection">Otkriven zlonamjerni softver:</string>
+    <string name="lblNotificationRealtimeDescription">Koristi se za prikaz broja skeniranih datoteka i održavanje pozadinske usluge</string>
+    <string name="main_starting_scan">Pokretanje skeniranja…</string>
+    <string name="main_database_loading">Učitavanje baze podataka…</string>
+    <string name="main_files_scanned_count">%s skeniranih datoteka</string>
+    <string name="self_test_result_success">Samotestiranje uspješno.</string>
+    <string name="self_test_result_failure">Samotestiranje nije uspjelo!</string>
+    <string name="deleted">Izbrisano!</string>
+    <string name="ignoreDetection">Zanemari</string>
+    <string name="deleteFile">Izbriši</string>
+    <string name="confirm_lookup_summary">Jeste li sigurni da želite otvoriti VirusTotal.com u svom web pregledniku sa sljedećim hash-om?</string>
+    <string name="detections_none">Nije pronađeno podudaranje :)</string>
+    <string name="confirm_lookup_title">Potvrdite traženje</string>
+    <string name="confirm_update_title">Potvrdite preuzimanje</string>
+    <string name="lblWroteTestFiles">Napisao test datoteke!</string>
+    <string name="accessibility_service_label">Hypatia skener veza</string>
+    <string name="lblNotificationLinkDetection">Otkrivena zlonamjerna veza:</string>
+    <string name="confirm_link_scanner_title">Omogućiti skener veza?</string>
+    <string name="lblFullCredits">Zasluge</string>
+    <string name="lblNotificationMalwareDetectionDescription">Koristi se za upozorenje kada se otkrije zlonamjerni softver</string>
+    <string name="lblNotificationRealtimeText">Poznati zlonamjerni softver bit će otkriven u stvarnom vremenu</string>
+    <string name="lblNotificationRealtimeStopped">Hypatia: Zaustavljeno skeniranje u stvarnom vremenu</string>
+    <string name="main_no_database_available">Nema dostupne baze podataka, ne skenira se…</string>
+    <string name="main_cancelling_scan">Otkazivanje skeniranja…</string>
+    <string name="main_files_pending_scan">%s datoteke čekaju skeniranje</string>
+    <string name="confirm_delete_title">Potvrdite brisanje</string>
+    <string name="delete_failed">Brisanje nije uspjelo!</string>
+    <string name="confirm_delete_summary">Jeste li sigurni da želite izbrisati sljedeću datoteku?</string>
+    <string name="ignored">Ignorirano!</string>
+    <string name="uninstallApp">Deinstaliraj</string>
+    <string name="confirm_update_summary">Čini se da ste na ograničenoj vezi. Jeste li sigurni da želite ažurirati baze podataka?
+\nMože preuzeti do %s megabajta podataka.</string>
+    <string name="accessibility_service_description">Izdvaja domene iz cjelokupnog tekstualnog sadržaja na zaslonu i uspoređuje ih s popisom blokiranih</string>
+    <string name="lblLinkScannerToggle">Skener veza</string>
+    <string name="confirm_link_scanner_summary">[EKSPERIMENTALNO]
+\nOvo će preuzeti dodatnu bazu podataka domena.
+\nSve domene pronađene u sadržaju zaslona provjerit će se u bazi podataka.
+\nTo zahtijeva ručno dodjeljivanje dopuštenja usluge pristupačnosti.
+\nTo može imati značajan utjecaj na performanse na zaslonima s velikom količinom teksta.</string>
+    <string name="main_database_loaded">Učitana baza podataka s potpisima %s</string>
+    <string name="lblNoNetwork">Nema mrežne veze!</string>
+</resources>

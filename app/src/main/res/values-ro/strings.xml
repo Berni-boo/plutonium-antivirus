@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lblOnionRoutingNotInstalled">Orbot nu este instalat!</string>
+    <string name="lblNotificationMalwareDetectionTitle">Malware detectat</string>
+    <string name="main_starting_scan">Scanare începută…</string>
+    <string name="main_cancelling_scan">Scanarea se anulează…</string>
+    <string name="main_files_scanned_count">%s fișiere scanate</string>
+    <string name="lblNoNetwork">Nici o rețea conectată!</string>
+    <string name="deleted">Șters!</string>
+    <string name="ignoreDetection">Ignoră</string>
+    <string name="confirm_delete_summary">Sunteți sigur(ă) că doriți să stergeți fișierul următor?</string>
+    <string name="uninstallApp">Dezinstalează</string>
+    <string name="accessibility_service_label">Hypatia Link Scanner</string>
+    <string name="lblNotificationLinkDetection">Link cu conținut malițios detectat:</string>
+    <string name="confirm_link_scanner_title">Porniți link scanner?</string>
+    <string name="main_database_loading">Baza de date se încarcă…</string>
+    <string name="main_database_loaded">Baza de date încărcată cu %s semnături</string>
+    <string name="main_files_pending_scan">%s fișiere în curs de scanare</string>
+    <string name="deleteFile">Șterge</string>
+    <string name="confirm_delete_title">Confirmați ștergerea</string>
+    <string name="delete_failed">Ștergere eșuată!</string>
+    <string name="ignored">Ignorat!</string>
+    <string name="confirm_update_title">Confirma-ți descărcarea</string>
+    <string name="lblLinkScannerToggle">Link Scanner</string>
+    <string name="app_version">Versiune: %s</string>
+    <string name="lblNotificationRealtimeDetection">Malware Detectat:</string>
+    <string name="lblOnionRoutingEnabledHint">Se descarcă prin Tor, asta poate dura un timp…</string>
+    <string name="lblFullCredits">Credite</string>
+    <string name="lblNotificationRealtimeTitle">Scaner in timp real</string>
+    <string name="lblNotificationRealtimeText">Malware-urile cunoscute vor fi detectate in timp real</string>
+    <string name="lblNotificationRealtimeStopped">Hypatia: Scanarea în timp real a fost oprită</string>
+    <string name="main_no_database_available">Nicio bază de date disponibilă, scanare anulată…</string>
+    <string name="lblNotificationMalwareDetectionDescription">Utilizat pentru a alerta când este detectat malware</string>
+    <string name="confirm_lookup_summary">Sunteți sigur(ă) că doriți să deschideți VirusTotal.com în browserul dvs. web cu următorul hash?</string>
+    <string name="confirm_update_summary">Se pare că aveți o conexiune contorizată. Sunteți sigur(ă) că doriți să actualizați bazele de date?
+\nSe pot descărca până la %s megabiti de date.</string>
+    <string name="accessibility_service_description">Extrage domeniile din tot conținutul text al ecranului și le verifică în raport cu o listă neagră</string>
+    <string name="app_disclaimer">Acesta este doar un scaner malware care compară fișierele cu hash-uri găsite anterior. Nu este o baghetă magică care îți păstrează întregul Android super sigur. Ar trebui să fii atent la ceea ce descarci!</string>
+    <string name="lblNotificationRealtimeDescription">Folosit pentru a afișa contorul fișierelor scanate și pentru a menține serviciul de fundal</string>
+    <string name="self_test_result_success">Auto-testarea a avut succes.</string>
+    <string name="self_test_result_failure">Auto-test eșuat!</string>
+    <string name="lookupVT">Căutare</string>
+    <string name="detections_none">Nu s-au găsesc potriviri :)</string>
+    <string name="confirm_lookup_title">Confirmă căutarea</string>
+    <string name="cache_scan_result_deletion_warning">Întrucât aceasta a fost o scanare de partajare, ar trebui să elimini sau să muți fișierul în carantină!</string>
+    <string name="lblWroteTestFiles">S-au scris fișierele de testare!</string>
+    <string name="confirm_link_scanner_summary">[EXPERIMENTAL]\nAceasta va descărca o bază de date suplimentară de domenii.\nOrice domenii găsite în conținutul ecranului vor fi verificate în baza de date.\nAcest lucru necesită acordarea manuală a permisiunii serviciului de accesibilitate.\nAcest lucru poate avea un impact substanțial de performanță asupra ecranelor cu cantități mari de text.</string>
+    <string name="see_notifications">Consultă Notificările pentru a gestiona fișierul infectat.</string>
+    <string name="database_not_loaded_link_scanner">Nicio bază de date încărcată. Actualizează bazele de date pentru a utiliza scanerul de link-uri.</string>
+    <string name="link_scanner_notification_text">Ecranul va fi scanat și legăturile rău intenționate vor fi detectate în timp real</string>
+    <string name="link_scanner_notification_description">Folosit pentru a afișa informațiile de scanare a link-urilor.</string>
+</resources>

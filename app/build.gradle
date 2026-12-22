@@ -1,0 +1,154 @@
+plugins {
+    alias(libs.plugins.android.application)
+    alias(libs.plugins.kotlin.android)
+}
+
+def publisher = new Properties()
+rootProject.file('publisher.properties').withReader('UTF-8') { publisher.load(it) }
+
+// Der Upload-Schlüssel gehört nicht in den Quellcode. Ohne keystore.properties bleibt die Store-Version unsigniert.
+def keystoreFile = rootProject.file('keystore.properties')
+def keystore = new Properties()
+if (keystoreFile.exists()) keystoreFile.withReader('UTF-8') { keystore.load(it) }
+
+// "-PpublisherCheck=off" ist nur für Testbauten gedacht, die niemand sonst bekommt.
+gradle.taskGraph.whenReady { graph ->
+    def isRelease = graph.allTasks.any { it.project == project && it.name in ['assembleRelease', 'bundleRelease'] }
+    def missing = ['developerName', 'appName', 'appTitle', 'storeApplicationId', 'privacyPolicyUrl', 'sourceCodeUrl'].findAll { !publisher.getProperty(it, '').trim() }
+    if (isRelease && missing && findProperty('publisherCheck') != 'off') {
+        throw new GradleException("Für die Store-Version fehlen Angaben in publisher.properties: ${missing.join(', ')}")
+    }
+}
+
+androidComponents {
+    onVariants(selector().withBuildType('release')) { variant ->
+        variant.applicationId.set(publisher.getProperty('storeApplicationId'))
+    }
+}
+
+android {
+    compileSdkVersion 36
+    namespace 'us.spotco.malwarescanner'
+
+    defaultConfig {
+        applicationId "de.local.sicherheitsscanner"
+        resValue "string", "app_name", publisher.getProperty('appName')
+        resValue "string", "app_title", publisher.getProperty('appTitle')
+        minSdkVersion 21
+        targetSdkVersion 36
+        if (System.properties.containsKey('versionCodeOverride')) {
+            versionCode System.getProperty('versionCodeOverride') as Integer
+        } else {
+            versionCode 1000
+        }
+        versionName "1.0.0"
+        if (System.properties.containsKey('versionNameSuffix')) {
+            versionNameSuffix System.getProperty('versionNameSuffix')
+        }
+        resConfigs 'en', 'de'
+        // Other languages lack the texts of the dashboard.
+        buildConfigField 'String', 'APP_NAME', "\"${publisher.getProperty('appName', '').trim()}\""
+        buildConfigField 'String', 'DEVELOPER_NAME', "\"${publisher.getProperty('developerName', '').trim()}\""
+        buildConfigField 'String', 'PRIVACY_POLICY_URL', "\"${publisher.getProperty('privacyPolicyUrl', '').trim()}\""
+        buildConfigField 'String', 'SOURCE_CODE_URL', "\"${publisher.getProperty('sourceCodeUrl', '').trim()}\""
+    }
+    signingConfigs {
+        if (keystoreFile.exists()) {
+            upload {
+                storeFile rootProject.file(keystore.getProperty('storeFile'))
+                storePassword keystore.getProperty('storePassword')
+                keyAlias keystore.getProperty('keyAlias')
+                keyPassword keystore.getProperty('keyPassword')
+            }
+        }
+    }
+    buildTypes {
+        debug {
+            debuggable true
+
+            // suffix the app id and the app name with git branch name
+            def workingBranch = getGitWorkingBranch()
+            def normalizedWorkingBranch = workingBranch.replaceFirst("^[^A-Za-z]+", "").replaceAll("[^0-9A-Za-z]+", "")
+            if (normalizedWorkingBranch.isEmpty() || workingBranch == "master" || workingBranch == "dev" || workingBranch == "stable") {
+                // default values when branch name could not be determined or is master, dev or stable
+                applicationIdSuffix ".debug"
+                resValue "string", "app_name", publisher.getProperty('appName')
+            } else {
+                applicationIdSuffix ".debug." + normalizedWorkingBranch
+                resValue "string", "app_name", publisher.getProperty('appName') + " " + workingBranch
+            }
+
+            zipAlignEnabled true
+
+        }
+        release {
+            if (System.properties.containsKey('packageSuffix')) {
+                applicationIdSuffix System.getProperty('packageSuffix')
+                resValue "string", "app_name", publisher.getProperty('appName') + " " + System.getProperty('packageSuffix')
+            }
+            if (keystoreFile.exists()) signingConfig signingConfigs.upload
+            minifyEnabled true
+            shrinkResources false // disabled to fix F-Droid's reproducible build
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+        }
+    }
+    lint {
+        abortOnError false
+    }
+    packagingOptions {
+        exclude 'org/bouncycastle/pqc/crypto/picnic/lowmcL1.bin.properties'
+        exclude 'org/bouncycastle/pqc/crypto/picnic/lowmcL3.bin.properties'
+        exclude 'org/bouncycastle/pqc/crypto/picnic/lowmcL5.bin.properties'
+        exclude 'org/bouncycastle/x509/CertPathReviewerMessages.properties'
+        exclude 'org/bouncycastle/x509/CertPathReviewerMessages_de.properties'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+        encoding 'utf-8'
+    }
+    kotlinOptions {
+        jvmTarget = "17"
+    }
+    testOptions {
+        unitTests.returnDefaultValues = true
+    }
+    buildFeatures {
+        buildConfig = true
+    }
+    dependenciesInfo {
+
+        // Disables dependency metadata when building APKs.
+        includeInApk = false
+        // Disables dependency metadata when building Android App Bundles.
+        includeInBundle = false
+    }
+}
+
+dependencies {
+    testImplementation "junit:junit:4.13.2"
+
+    implementation(libs.commons.io)
+    implementation(libs.bouncycastle.bcpg)
+    implementation(libs.guava)
+
+    implementation(libs.androidx.appcompat)
+    implementation(libs.androidx.documentfile)
+    implementation(libs.androidx.core.ktx)
+}
+
+static String getGitWorkingBranch() {
+    try {
+        def gitProcess = "git rev-parse --abbrev-ref HEAD".execute()
+        gitProcess.waitFor()
+        if (gitProcess.exitValue() == 0) {
+            return gitProcess.text.trim()
+        } else {
+            // not a git repository
+            return ""
+        }
+    } catch (IOException ignored) {
+        // git was not found
+        return ""
+    }
+}

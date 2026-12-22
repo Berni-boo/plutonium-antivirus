@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_version">Weergawe: %s</string>
+    <string name="lblOnionRoutingEnabledHint">Laai tans af deur Tor, dit mag \'n oogknip neem…</string>
+    <string name="lblOnionRoutingNotInstalled">Orbot of InviZible is nie geïnstalleer nie!</string>
+    <string name="lblFullCredits">Erkennings</string>
+    <string name="lblNotificationMalwareDetectionTitle">Wanware Opgetel</string>
+    <string name="lblNotificationMalwareDetectionDescription">Gebruik om te waarsku wanneer wanware opgetel word</string>
+    <string name="lblNotificationRealtimeTitle">Intydse Skandering</string>
+    <string name="lblNotificationRealtimeDescription">Gebruik om aantal lêers wat geskandeer is aan te dui en die agtergrond diens aktief te hou</string>
+    <string name="lblNotificationRealtimeText">Bekende wanware sal intyds opgetel word</string>
+    <string name="lblNotificationRealtimeStopped">Hypatia: Intydse Skandering Gestaak</string>
+    <string name="lblNotificationRealtimeDetection">Wanware Opgetel:</string>
+    <string name="main_no_database_available">Geen databasis beskikbaar, skandeer dus nie…</string>
+    <string name="main_starting_scan">Begin tans skandering…</string>
+    <string name="main_cancelling_scan">Kanseleer tans skandering…</string>
+    <string name="main_files_pending_scan">%s lêers wag hul beurt af</string>
+    <string name="main_database_loading">Laai tans databasis af…</string>
+    <string name="main_database_loaded">Databasis gelaai met %s huts stempels</string>
+    <string name="main_files_scanned_count">%s lêers geskandeer</string>
+</resources>

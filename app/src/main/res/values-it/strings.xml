@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_version">Versione: %s</string>
+    <string name="lblOnionRoutingEnabledHint">Aggiornamento tramite Tor, potrebbe volerci un po\'…</string>
+    <string name="lblOnionRoutingNotInstalled">Orbot non è installato!</string>
+    <string name="lblFullCredits">Riconoscimenti</string>
+    <string name="lblNotificationMalwareDetectionTitle">Malware rilevato</string>
+    <string name="lblNotificationMalwareDetectionDescription">Indica quando il malware è rilevato</string>
+    <string name="lblNotificationRealtimeTitle">Scansione in tempo reale</string>
+    <string name="lblNotificationRealtimeDescription">Indica il numero di file scansionati e mantiene il servizio in esecuzione in background</string>
+    <string name="lblNotificationRealtimeText">Il malware sarà rilevato in tempo reale</string>
+    <string name="lblNotificationRealtimeStopped">Hypatia: la scansione in tempo reale è stata interrotta</string>
+    <string name="lblNotificationRealtimeDetection">Malware rilevato:</string>
+    <string name="main_no_database_available">Nessun database selezionato, scansione annullata…</string>
+    <string name="main_starting_scan">Avviamento scansione…</string>
+    <string name="main_cancelling_scan">Annullamento scansione…</string>
+    <string name="main_files_pending_scan">%s file da scansionare</string>
+    <string name="main_database_loading">Caricamento database…</string>
+    <string name="main_database_loaded">Database caricato con %s firme</string>
+    <string name="main_files_scanned_count">%s file scansionati</string>
+    <string name="lblNoNetwork">Nessuna connessione a Internet!</string>
+    <string name="self_test_result_success">Il test autodiagnostico è andato a buon fine.</string>
+    <string name="self_test_result_failure">Il test autodiagnostico è fallito!</string>
+    <string name="lookupVT">Ricerca</string>
+    <string name="deleteFile">Elimina</string>
+    <string name="deleted">Eliminato!</string>
+    <string name="ignoreDetection">Ignora</string>
+    <string name="detections_none">Nessuna corrispondenza trovata :)</string>
+    <string name="confirm_lookup_title">Conferma la ricerca</string>
+    <string name="confirm_lookup_summary">Sei sicuro di voler cercare il seguente hash su VirusTotal.com tramite il tuo browser?</string>
+    <string name="confirm_delete_title">Conferma l\'eliminazione</string>
+    <string name="confirm_delete_summary">Sei sicuro di voler eliminare il seguente file?</string>
+    <string name="delete_failed">Eliminazione fallita!</string>
+    <string name="ignored">Ignorato!</string>
+    <string name="uninstallApp">Disinstalla</string>
+    <string name="confirm_update_title">Conferma scaricamento</string>
+    <string name="confirm_update_summary">Sembra che tu sia connesso a una rete a consumo. Sei sicuro di voler aggiornare i database?\nCiò potrebbe causare lo scaricamento di %s megabyte di dati.</string>
+    <string name="lblWroteTestFiles">I file di test sono stati scritti!</string>
+    <string name="lblNotificationLinkDetection">Link malevolo rilevato:</string>
+    <string name="confirm_link_scanner_title">Abilitare lo scanner di link?</string>
+    <string name="confirm_link_scanner_summary">[SPERIMENTALE]\nQuesta funzione scaricherà un database aggiuntivo di domini.\nOgni dominio visualizzato a schermo verrà confrontato con quelli nel database.\nCiò richiede l\'abilitazione manuale del servizio di accessibilità.\nCiò può avere un impatto considerevole sulle prestazioni quando sullo schermo è presente una grande quantità di testo.</string>
+    <string name="accessibility_service_label">Scanner di link di Hypatia</string>
+    <string name="accessibility_service_description">Estrae i domini dal testo visualizzato a schermo verifica se compaiono su una lista nera</string>
+    <string name="lblLinkScannerToggle">Scanner di link</string>
+</resources>

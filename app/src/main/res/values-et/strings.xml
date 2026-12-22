@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_version">Versioon: %s</string>
+    <string name="lblFullCredits">Rakenduse teave</string>
+    <string name="lblOnionRoutingEnabledHint">Laadime alla Tori võrgu kaudu, selleks võib natuke aega kuluda…</string>
+    <string name="lblOnionRoutingNotInstalled">Orbot on paigaldamata!</string>
+    <string name="lblNotificationMalwareDetectionTitle">Tuvasta pahavara</string>
+    <string name="lblNotificationMalwareDetectionDescription">Kasutusel hoiatamaks pahavara tuvastamisel</string>
+    <string name="lblNotificationRealtimeTitle">Kontrolli reaalajas</string>
+    <string name="lblNotificationRealtimeDescription">See eelistus hoiab taustateenust töös ja kuvab kontrollitud failide loendit</string>
+    <string name="lblNotificationRealtimeText">Tuvastame teadaoleva pahavara reaalajas</string>
+    <string name="lblNotificationRealtimeStopped">Hypatia: Reaalajas kontroll on peatatud</string>
+    <string name="lblNotificationRealtimeDetection">Tuvastasime pahavara:</string>
+    <string name="main_no_database_available">Viirusetunnuste andmebaasi pole olemas, viiruste kontrollimine pole võimalik…</string>
+    <string name="main_starting_scan">Alustame kontrollimist…</string>
+    <string name="main_cancelling_scan">Katkestame kontrollimise…</string>
+    <string name="main_files_pending_scan">%s faili on kontrollimise ootel</string>
+    <string name="main_database_loading">Laadime andmebaasi…</string>
+    <string name="main_database_loaded">Laadisime %s viirusetunnusega andmebaasi</string>
+    <string name="main_files_scanned_count">Kontrollisime %s faili</string>
+    <string name="lblNoNetwork">Võrguühendus puudub!</string>
+    <string name="self_test_result_success">Enesetest õnnestus.</string>
+    <string name="self_test_result_failure">Enesetest ei õnnestunud!</string>
+    <string name="lookupVT">Kontrollimise tulemus</string>
+    <string name="deleteFile">Kustuta</string>
+    <string name="deleted">Kustutatud!</string>
+    <string name="ignoreDetection">Eira</string>
+    <string name="detections_none">Ei leidnud ühtegi vastet viirusetunnustele :)</string>
+    <string name="confirm_lookup_title">Kinnita kontrolli tulemus</string>
+    <string name="confirm_lookup_summary">Kas sa oled kindel et soovid avada oma veebibrauseris VirusTotal.com saidi antud räsiga?</string>
+    <string name="confirm_delete_title">Kinnita kustutamine</string>
+    <string name="confirm_delete_summary">Kas sa oled kindel, et soovid selle faili kustutada?</string>
+    <string name="delete_failed">Kustutamine ei õnnestunud!</string>
+    <string name="ignored">Eiratud!</string>
+    <string name="uninstallApp">Eemalda paigaldus</string>
+    <string name="confirm_update_title">Kinnita allalaadimine</string>
+    <string name="lblWroteTestFiles">Salvestasime testfailid!</string>
+    <string name="confirm_update_summary">Tundub, et kasutad mahupõhist internetiühendust. Kas sa oled kindel, et soovid uuendada viirusetunnuste andmebaase?
+\nLaadime alla kuni %s megabaiti andmeid.</string>
+    <string name="accessibility_service_label">Hypatia linkide kontrollija</string>
+    <string name="lblNotificationLinkDetection">Tuvastasime pahavara lingi:</string>
+    <string name="lblLinkScannerToggle">Linkide kontrollija</string>
+    <string name="accessibility_service_description">Tuvastame kogu ekraanivaates leiduvad kõik lingid ning kontrollime nende olemasolu pahavara linkide andmekogus</string>
+    <string name="confirm_link_scanner_title">Kas võtad linkide kontrollija kasutusele?</string>
+    <string name="confirm_link_scanner_summary">[KATSELINE]
+\nSelle lahenduse puhul laadime alla täiendava domeenide andmekogu.
+\nKoontrollime kõiki ekraanil leiduvate domeenide olemasolu selles andmebaasis.
+\nSellise kontrolli toimimine eeldab, et sa käsitsi annad rakendusele õiguse kasutada ligipääsetavuse funktsionaalsust.
+\nKui ekraanivaates on palju teksti, siis annab selline kontroll nutiseadme jõudluses märgatavalt tunda.</string>
+    <string name="app_disclaimer">See on ainus pahavara skaneerija, mis võrdleb faile varemleitud räsidega. Loomulikult pole see võlukepike, mis tagab, et sinu Androidi-põhine nutiseade on superturvaline. Alati pead ka ise olema ettevaatlik ja vaatama, mida laadid alla ja klõpsid!</string>
+    <string name="cache_scan_result_deletion_warning">Kuna antud juhul skaneerisid jaosmeediat, siis pead faili käsitsi kustutama või karantiini panema!</string>
+    <string name="see_notifications">Nakatunud failiga tehtavate toimingute valikud leiad teavitusest.</string>
+    <string name="database_not_loaded_link_scanner">Ühtegi andmebaasi pole laaditud. Palun uuenda andmebaasid linkide skanneri jaoks.</string>
+    <string name="link_scanner_notification_text">Ekraanivaade saab olema skaneeritud ja kahtlased lingid tuvastatud reaalajas</string>
+    <string name="link_scanner_notification_description">Kasutusel linkide skaneerimise teabe näitamiseks.</string>
+</resources>

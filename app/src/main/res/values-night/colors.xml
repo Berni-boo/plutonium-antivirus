@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Semantic colours of the Plutonium brand: glowing green on near-black, and its light counterpart. -->
+<resources>
+    <color name="surface_page">#07110B</color>
+    <color name="surface_card">#0E1C13</color>
+    <color name="surface_log">#000000</color>
+    <color name="text_primary">#F0FDF4</color>
+    <color name="text_secondary">#9DB5A5</color>
+    <color name="text_on_action">#052E16</color>
+    <color name="border_default">#1D3326</color>
+    <color name="border_strong">#5F7D6B</color>
+    <color name="action_primary">#4ADE80</color>
+    <color name="action_primary_active">#22C55E</color>
+    <color name="action_disabled">#1D3326</color>
+    <color name="text_disabled">#6F8A7A</color>
+    <color name="text_link">#4ADE80</color>
+    <color name="action_destructive_text">#F87171</color>
+    <color name="feedback_success_text">#4ADE80</color>
+    <color name="feedback_error_text">#F87171</color>
+    <color name="feedback_warning_text">#FBBF24</color>
+    <color name="interactive_pressed">#1D3326</color>
+</resources>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_version">Versão: %s</string>
+    <string name="lblOnionRoutingEnabledHint">Baixando via Tor, isto pode demorar um pouco…</string>
+    <string name="lblOnionRoutingNotInstalled">O Orbot não está instalado!</string>
+    <string name="lblFullCredits">Créditos</string>
+    <string name="lblNotificationMalwareDetectionTitle">Detecção de Malware</string>
+    <string name="lblNotificationMalwareDetectionDescription">Usado para alertar quando malware é detectado</string>
+    <string name="lblNotificationRealtimeTitle">Busca em Tempo Real</string>
+    <string name="lblNotificationRealtimeDescription">Usado para mostrar o contador de arquivos escaneados e manter o serviço em segundo plano</string>
+    <string name="lblNotificationRealtimeText">Malware conhecido será detectado em tempo real</string>
+    <string name="lblNotificationRealtimeStopped">Hypatia: A varredura em tempo real foi interrompida</string>
+    <string name="lblNotificationRealtimeDetection">Malware Detectado:</string>
+    <string name="main_no_database_available">Nenhum banco de dados disponível, a busca não será feita…</string>
+    <string name="main_starting_scan">Iniciando busca…</string>
+    <string name="main_cancelling_scan">Cancelando busca…</string>
+    <string name="main_files_pending_scan">%s arquivos pendentes para busca</string>
+    <string name="main_database_loading">Carregando banco de dados…</string>
+    <string name="main_database_loaded">Banco de dados carregado com %s assinaturas</string>
+    <string name="main_files_scanned_count">%s arquivos buscados</string>
+    <string name="lblNoNetwork">Nenhuma rede conectada!</string>
+    <string name="self_test_result_success">A auto-verificação foi feita com sucesso.</string>
+    <string name="self_test_result_failure">A auto-verificação falhou!</string>
+    <string name="lookupVT">Consultar</string>
+    <string name="deleteFile">Excluir</string>
+    <string name="deleted">Excluído!</string>
+    <string name="ignoreDetection">Ignorar</string>
+    <string name="detections_none">Nenhuma correspondência encontrada :)</string>
+    <string name="confirm_lookup_title">Confirmar consulta</string>
+    <string name="confirm_lookup_summary">Você tem certeza que deseja abrir VirusTotal.com em seu navegador web com a hash seguinte?</string>
+    <string name="confirm_delete_title">Confirmar exclusão</string>
+    <string name="confirm_delete_summary">Você tem certeza que deseja excluir o arquivo seguinte?</string>
+    <string name="delete_failed">Falha ao excluir!</string>
+    <string name="ignored">Ignorado!</string>
+    <string name="uninstallApp">Desinstalar</string>
+    <string name="confirm_update_title">Confirmar download</string>
+    <string name="confirm_update_summary">Você parece estar em uma conexão medida. Você tem certeza que deseja atualizar os bancos de dados?
+\nPode precisar de %s MBs.</string>
+    <string name="lblWroteTestFiles">Arquivos de auto-verificação foram criados!</string>
+    <string name="confirm_link_scanner_summary">[EXPERIMENTAL]
+\nBaixará um banco de dados adicional de domínios.
+\nQualquer domínio encontrado no conteúdo da tela será verificado no banco de dados.
+\nPrecisa que a permissão de serviço de acessibilidade seja concedida manualmente.
+\nPode ter um impacto considerável em telas com grandes quantidades de texto.</string>
+    <string name="accessibility_service_label">Busca de Links do Hypatia</string>
+    <string name="accessibility_service_description">Extrai domínios de todo o conteúdo de texto da tela e verifica se estão numa lista de bloqueio</string>
+    <string name="lblNotificationLinkDetection">Link Malicioso Detectado:</string>
+    <string name="lblLinkScannerToggle">Busca de Links</string>
+    <string name="confirm_link_scanner_title">Ativar a busca de links?</string>
+    <string name="app_disclaimer">Esse é apenas um verificador de malware que compara arquivos com hashes encontrados anteriormente. Não é uma varinha mágica que mantém todo o seu Android super seguro. Você deve ter cuidado com o que baixa/clica!</string>
+    <string name="cache_scan_result_deletion_warning">Como essa foi uma varredura de compartilhamento, você deve remover manualmente ou colocar o arquivo em quarentena!</string>
+</resources>

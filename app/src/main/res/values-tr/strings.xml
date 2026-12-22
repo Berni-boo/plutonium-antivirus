@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_version">Sürüm: %s</string>
+    <string name="lblOnionRoutingEnabledHint">Tor üzerinden indiriliyor, bu uzun sürebilir…</string>
+    <string name="lblOnionRoutingNotInstalled">Orbot kurulu değil!</string>
+    <string name="lblFullCredits">Katkıda bulunanlar</string>
+    <string name="lblNotificationMalwareDetectionTitle">Kötücül Yazılım Tespiti</string>
+    <string name="lblNotificationMalwareDetectionDescription">Kötücül yazılım bulunduğunda haber vermek için kullanılır</string>
+    <string name="lblNotificationRealtimeTitle">Gerçek zamanlı tarayıcı</string>
+    <string name="lblNotificationRealtimeDescription">Taranan dosya sayacını göstermek ve arka plan servisinin devamı için kullanılır</string>
+    <string name="lblNotificationRealtimeText">Bilinen kötücüller gerçek zamanlı olarak tespit edilecektir</string>
+    <string name="lblNotificationRealtimeStopped">Hypatia: Gerçek Zamanlı Tarama Durduruldu</string>
+    <string name="lblNotificationRealtimeDetection">Kötücül Yazılım Tespit Edildi:</string>
+    <string name="main_no_database_available">Hiçbir veri tabanı mevcut değil, tarama yapılmıyor…</string>
+    <string name="main_starting_scan">Tarama başlatılıyor…</string>
+    <string name="main_cancelling_scan">Tarama iptal ediliyor…</string>
+    <string name="main_files_pending_scan">%s dosya taranmayı bekliyor</string>
+    <string name="main_database_loading">Veri tabanı yükleniyor…</string>
+    <string name="main_database_loaded">Veri tabanı, %s imza ile yüklendi</string>
+    <string name="main_files_scanned_count">%s dosya tarandı</string>
+    <string name="lblNoNetwork">Hiçbir şebeke bağlı değil!</string>
+    <string name="self_test_result_success">Kendi kendini deneme başarılı.</string>
+    <string name="self_test_result_failure">Kendi kendini deneme başarısız oldu!</string>
+    <string name="lookupVT">Ara</string>
+    <string name="deleteFile">Sil</string>
+    <string name="deleted">Silindi!</string>
+    <string name="ignoreDetection">Görmezden gel</string>
+    <string name="detections_none">Hiçbir eşleşme bulunamadı :)</string>
+    <string name="confirm_lookup_title">Aramayı teyit et</string>
+    <string name="confirm_lookup_summary">VirusTotal.com sitesini aşağıdaki karma değeri ile İnternet tarayıcınızda açmak istediğinizden emin misiniz?</string>
+    <string name="confirm_delete_title">Silmeyi doğrula</string>
+    <string name="confirm_delete_summary">Aşağıdaki dosyayı silmek istediğinizden emin misiniz?</string>
+    <string name="delete_failed">Silme başarısız oldu!</string>
+    <string name="ignored">Görmezden gelindi!</string>
+    <string name="uninstallApp">Kurlumu kaldır</string>
+    <string name="confirm_update_title">İndirmeyi doğrula</string>
+    <string name="confirm_update_summary">Ölçümlü bir bağlantı kullanıyorsunuz gibi görünüyor. Veri tabanlarını güncellemek istediğinizden emin misiniz?\nBu, %s megabayta kadar veri indirebilir.</string>
+    <string name="lblWroteTestFiles">Kendi kendini deneme dosyaları yazıldı!</string>
+    <string name="confirm_link_scanner_title">Bağlantı tarayıcısı etkinleştirilsin mi?</string>
+    <string name="accessibility_service_label">Hypatia Bağlantı Tarayıcısı</string>
+    <string name="accessibility_service_description">Tüm metin ekran içeriğinden alan isimlerini çıkarır ve bunları bir engelleme listesiyle karşılaştırır</string>
+    <string name="lblNotificationLinkDetection">Kötücül Bağlantı Tespit Edildi:</string>
+    <string name="lblLinkScannerToggle">Bağlantı Tarayıcısı</string>
+    <string name="confirm_link_scanner_summary">[DENEYSEL]
+\nBu, ilave bir alan isimleri veri tabanı indirecektir.
+\nEkran içeriğinde bulunan her alan adı veri tabanıyla karşılaştırılacaktır.
+\nBu, erişilebilirlik hizmetine elle izin verilmesine ihtiyaç duyar.
+\nBüyük miktarda metin içeren ekranlarda, bunun performansa önemli olumsuz etkisi olabilir.</string>
+</resources>

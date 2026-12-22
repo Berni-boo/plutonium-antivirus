@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_version">Wersja: %s</string>
+    <string name="lblOnionRoutingEnabledHint">Pobieranie przez Tor, może to zająć chwilę…</string>
+    <string name="lblOnionRoutingNotInstalled">Orbot nie jest zainstalowany!</string>
+    <string name="lblFullCredits">Uznania</string>
+    <string name="lblNotificationMalwareDetectionTitle">Wykrywanie złośliwego oprogramowania</string>
+    <string name="lblNotificationMalwareDetectionDescription">Wykorzystywane do informowania, gdy wykryto złośliwe oprogramowanie</string>
+    <string name="lblNotificationRealtimeTitle">Skaner w czasie rzeczywistym</string>
+    <string name="lblNotificationRealtimeDescription">Wykorzystywane dla wyświetlania licznika skanowanych plików i utrzymywania usługi w tle</string>
+    <string name="lblNotificationRealtimeText">Znane złośliwe oprogramowanie będzie wykrywane w czasie rzeczywistym</string>
+    <string name="lblNotificationRealtimeStopped">Hypatia: Zatrzymano skanowanie w czasie rzeczywistym</string>
+    <string name="lblNotificationRealtimeDetection">Wykryto złośliwe oprogramowanie:</string>
+    <string name="main_no_database_available">Baza danych nie jest dostępna, nie skanuję…</string>
+    <string name="main_starting_scan">Rozpoczynanie skanowania…</string>
+    <string name="main_cancelling_scan">Anulowanie skanowania…</string>
+    <string name="main_files_pending_scan">%s plików oczekuje na skanowanie</string>
+    <string name="main_database_loading">Ładowanie bazy danych…</string>
+    <string name="main_database_loaded">Załadowano bazę danych z %s sygnaturami</string>
+    <string name="main_files_scanned_count">Zeskanowano %s plików</string>
+    <string name="confirm_lookup_summary">Czy na pewno chcesz otworzyć VirusTotal.com w swojej przeglądarce internetowej z następującym hashem?</string>
+    <string name="accessibility_service_description">Wyodrębnia domeny z całej zawartości tekstowej ekranu i porównuje je z listą zablokowanych</string>
+    <string name="delete_failed">Nie udało się usunąć!</string>
+    <string name="self_test_result_failure">Autotest nie powiódł się!</string>
+    <string name="app_disclaimer">To tylko skaner malware, który porównuje pliki z wcześniej znalezionymi haszami. Nie magiczna różdżka, która zapewnia super bezpieczeństwo całego twojego androida. Powinieneś uważać na to, co pobierasz/klikasz!</string>
+    <string name="lblNoNetwork">Brak połączenia z internetem!</string>
+    <string name="deleteFile">Usuń</string>
+    <string name="deleted">Usunięte!</string>
+    <string name="ignoreDetection">Ignoruj</string>
+    <string name="detections_none">Nie dopasowano wyników :)</string>
+    <string name="confirm_delete_title">Potwierdź usunięcie</string>
+    <string name="confirm_delete_summary">Czy na pewno chcesz usunąć następujący plik?</string>
+    <string name="ignored">Zignorowano!</string>
+    <string name="uninstallApp">Odinstaluj</string>
+    <string name="confirm_update_title">Potwierdź pobranie</string>
+    <string name="confirm_update_summary">Wygląda na to, że korzystasz z połączenia taryfowego. Czy na pewno chcesz zaktualizować bazy danych?\nMoże pobrać do %s megabajtów danych.</string>
+    <string name="lblWroteTestFiles">Zapisano pliki testowe!</string>
+    <string name="lblNotificationLinkDetection">Wykryto złośliwy link:</string>
+    <string name="lblLinkScannerToggle">Skaner linków</string>
+    <string name="confirm_link_scanner_title">Włączyć skaner linków?</string>
+    <string name="confirm_link_scanner_summary">[EKSPERYMENTALNE]\nSpowoduje to pobranie dodatkowej bazy danych domen.\nWszystkie domeny znalezione w zawartości ekranu zostaną sprawdzone w bazie danych.\nWymaga to ręcznego udzielenia uprawnień usługi ułatwień dostępu.\nMoże to mieć znaczący wpływ na wydajność ekranów z dużą ilością tekstu.</string>
+    <string name="cache_scan_result_deletion_warning">Ponieważ było to skanowanie współdzielone, należy ręcznie usunąć plik lub umieścić go w kwarantannie!</string>
+    <string name="self_test_result_success">Autotest zakończony sukcesem.</string>
+    <string name="see_notifications">Aby zarządzać zainfekowanym plikiem, przejdź do sekcji Powiadomienia.</string>
+</resources>

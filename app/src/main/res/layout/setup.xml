@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/setupRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:ignore="UnusedAttribute">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="@dimen/space_lg"
+            android:paddingTop="@dimen/space_xl"
+            android:paddingEnd="@dimen/space_lg"
+            android:paddingBottom="@dimen/space_lg">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:layout_width="@dimen/brand_mark"
+                android:layout_height="@dimen/brand_mark"
+                android:layout_marginStart="@dimen/brand_mark_inset"
+                android:importantForAccessibility="no"
+                app:srcCompat="@drawable/brand_mark" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_lg"
+                android:accessibilityHeading="true"
+                android:text="@string/setup_title"
+                android:textColor="@color/text_primary"
+                android:textSize="@dimen/text_display"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/setupIntro"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_md"
+                android:lineSpacingMultiplier="1.2"
+                android:textColor="@color/text_secondary"
+                android:textSize="@dimen/text_body" />
+
+            <include
+                android:id="@+id/stepSignatures"
+                layout="@layout/setup_step"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_xl" />
+
+            <include
+                android:id="@+id/stepAccess"
+                layout="@layout/setup_step"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_sm" />
+
+            <include
+                android:id="@+id/stepScan"
+                layout="@layout/setup_step"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_sm" />
+        </LinearLayout>
+    </ScrollView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="@dimen/space_lg"
+        android:paddingTop="@dimen/space_md"
+        android:paddingEnd="@dimen/space_lg"
+        android:paddingBottom="@dimen/space_md">
+
+        <TextView
+            android:id="@+id/setupNote"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:accessibilityLiveRegion="polite"
+            android:gravity="center_vertical"
+            android:lineSpacingMultiplier="1.2"
+            android:minHeight="@dimen/control_large"
+            android:text="@string/setup_wait"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_body"
+            android:visibility="gone" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/setupPrimary"
+            style="@style/Button.Primary" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/setupSecondary"
+            style="@style/Button.Text"
+            android:layout_marginTop="@dimen/space_sm" />
+    </LinearLayout>
+</LinearLayout>
