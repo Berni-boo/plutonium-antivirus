@@ -206,4 +206,5 @@
     <string name="frequency_option_daily">Daily</string>
     <string name="frequency_option_twice">Every 12 hours</string>
     <string name="frequency_option_weekly">Weekly</string>
+    <string name="about_licences">Licences</string>
 </resources>
